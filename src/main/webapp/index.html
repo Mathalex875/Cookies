@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión - Inicio</title>
+    <style>
+        /* ===== RESET Y CONFIGURACIÓN GENERAL ===== */
+        /* Elimina márgenes por defecto y establece box-sizing para todos los elementos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* ===== ESTILOS DEL CUERPO ===== */
+        /* Fondo con gradiente moderno y centrado del contenido */
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #333;
+        }
+
+        /* ===== CONTENEDOR PRINCIPAL ===== */
+        /* Tarjeta blanca con sombra y bordes redondeados */
+        .main-container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 600px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* ===== CABECERA PRINCIPAL ===== */
+        /* Estilos del título principal */
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* ===== PANEL INFORMATIVO ===== */
+        /* Caja de mensaje con estilo destacado */
+        .mensaje {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-left: 5px solid #4CAF50;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 25px 0;
+            text-align: left;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .mensaje strong {
+            color: #2e7d32;
+            font-size: 1.1rem;
+        }
+
+        .mensaje p {
+            margin-top: 8px;
+            color: #388e3c;
+            line-height: 1.5;
+        }
+
+        /* ===== CONTENEDOR DE ENLACES ===== */
+        /* Área para los botones de navegación */
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        /* ===== ESTILOS DE LOS BOTONES ===== */
+        /* Enlaces con apariencia de botones modernos */
+        .nav-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Efecto hover para los botones */
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.4);
+            background: linear-gradient(135deg, #45a049, #4CAF50);
+        }
+
+        /* Efecto al hacer clic */
+        .nav-btn:active {
+            transform: translateY(-1px);
+        }
+
+        /* ===== PIE DE PÁGINA ===== */
+        /* Información adicional en la parte inferior */
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+
+        /* ===== ANIMACIONES ===== */
+        /* Animación de entrada suave para el contenedor */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Aplicar animación al contenedor principal */
+        .main-container {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* ===== DISEÑO RESPONSIVE ===== */
+        /* Ajustes para tablets */
+        @media (max-width: 768px) {
+            .main-container {
+                padding: 30px;
+                margin: 20px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Ajustes para móviles */
+        @media (max-width: 480px) {
+            .main-container {
+                padding: 20px;
+                margin: 10px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .nav-btn {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+
+            .mensaje {
+                padding: 15px;
+            }
+        }
+
+        /* ===== ESTILOS ADICIONALES PARA MEJORAR UX ===== */
+        /* Efecto de brillo al pasar el mouse sobre los botones */
+        .nav-btn:hover {
+            filter: brightness(1.1);
+        }
+
+        /* Transición suave para todos los elementos interactivos */
+        * {
+            transition: all 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+<!-- CONTENEDOR PRINCIPAL DE LA PÁGINA -->
+<div class="main-container">
+
+    <!-- CABECERA CON TÍTULO PRINCIPAL -->
+    <h1>🍪 Sistema de Gestión de Cookies</h1>
+
+    <!-- PANEL INFORMATIVO SOBRE LA FUNCIONALIDAD -->
+    <div class="mensaje">
+        <strong>🔒 Característica de Seguridad:</strong>
+        <p>Los precios de los productos solo son visibles para usuarios registrados.
+            Debes iniciar sesión para acceder a toda la información del sistema.</p>
+    </div>
+
+    <!-- CONTENEDOR DE BOTONES DE NAVEGACIÓN -->
+    <div class="nav-links">
+        <!-- BOTÓN PARA IR A LA PÁGINA DE PRODUCTOS -->
+        <a href="productos.html" class="nav-btn">
+            📦 Ver Lista de Productos
+        </a>
+
+        <!-- BOTÓN PARA INICIAR SESIÓN -->
+        <a href="login.html" class="nav-btn">
+            🔐 Iniciar Sesión
+        </a>
+    </div>
+
+    <!-- PIE DE PÁGINA INFORMATIVO -->
+    <div class="footer">
+        <p>Sistema desarrollado con tecnología Java Servlet y gestión de cookies</p>
+    </div>
+</div>
+</body>
+</html>
